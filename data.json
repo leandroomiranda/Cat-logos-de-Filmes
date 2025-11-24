@@ -1,0 +1,32 @@
+[
+{
+    "nome":"Curtindo a Vida Adoidado",
+    "descrição": "Um estudante do último ano do ensino médio está determinado a ter um dia de folga da escola, apesar do que o diretor possa pensar.",
+    "ano": 1986,
+    "link": "https://pt.wikipedia.org/wiki/Ferris_Bueller%27s_Day_Off"
+},
+{
+    "nome": "Pulp Fiction: Tempo de Violência",
+    "descrição": "As vidas de dois assassinos da máfia, um boxeador, a esposa de um gângster e um par de bandidos se entrelaçam em quatro contos de violência e redenção.",
+    "ano": 1994,
+    "link": "https://pt.wikipedia.org/wiki/Pulp_Fiction"
+},
+{
+    "nome": "O Poderoso Chefão",
+    "descrição": "O patriarca de uma dinastia do crime organizado transfere o controle de seu império clandestino para seu filho relutante.",
+    "ano": 1972,
+    "link": "https://pt.wikipedia.org/wiki/The_Godfather"
+},
+{
+    "nome": "Batman: O Cavaleiro das Trevas",
+    "descrição": "Quando a ameaça conhecida como Coringa emerge de seu passado misterioso, ele causa estragos e caos nas pessoas de Gotham.",
+    "ano": 2008,
+    "link": "https://pt.wikipedia.org/wiki/The_Dark_Knight"
+},
+{
+    "nome": "Matrix",
+    "descrição": "Um hacker de computador aprende com rebeldes misteriosos sobre a verdadeira natureza de sua realidade e seu papel na guerra contra seus controladores.",
+    "ano": 1999,
+    "link": "https://pt.wikipedia.org/wiki/The_Matrix"
+}
+]
